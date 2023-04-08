@@ -1,5 +1,7 @@
 Sets are collections of questions that can be used to facilitate active learning in Conceita Learn. This page will explain how to create a set and set its name and shuffle options.
 
+> Please note that if you wish to use a ' character within your set, you must place a backslash before it. Failure to do so may result in an error in your set.
+
 ## Set Name
 
 A set's name is a short but descriptive title that will help teachers and students identify the questions in the set. To set a set's name, use the following code:
