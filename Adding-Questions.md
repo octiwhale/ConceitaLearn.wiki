@@ -1,5 +1,7 @@
 When creating a set, you can add questions in the "data" item. Each question should have a unique name and should be formatted in JSON. This page will guide you on how to create multiple choice and written questions, as well as how to change the options and set a description.
 
+> Please note that if you wish to use a ' character within your set, you must place a backslash before it. Failure to do so may result in an error in your set.
+
 ## Multiple Choice Question
 
 To create a multiple choice question, use the following format:
