@@ -1,1 +1,9 @@
-Welcome to the ConceitaLearn wiki!
+Welcome to Conceita Learn, an innovative platform that revolutionizes the way students learn. Our platform is designed to facilitate active learning by integrating questions with gameplay, making learning fun, engaging, and effective. 
+
+Conceita Learn was created by a middle school student from Oklahoma, Evan Tanner, who saw the many problems that other learning platforms imposed on students and teachers alike. Evan recognized that traditional learning methods often fail to capture the attention of students, and he was determined to create a solution that would make learning more enjoyable and accessible for everyone.
+
+The Conceita Learn platform is based on a scientifically-proven technique that encourages associative learning, where students learn to associate answering questions correctly with being able to play the game more. Our unique method involves asking a single question at regular intervals during gameplay, and the student must answer correctly to resume playing. This approach not only motivates students to learn but also ensures that they retain information more effectively.
+
+One of the unique advantages of our platform is the flexibility it offers to teachers. They can create sets of multiple-choice and written response questions with no limit to the number of correct or incorrect answer choices. Additionally, our platform automates the acceptance of numerical responses, including variants of the same response. Teachers can also provide a long description of a question, which may include HTML, to help students understand a concept.
+
+At Conceita Learn, we believe that learning should be accessible and enjoyable for everyone. Our platform is designed to make learning fun and engaging, to foster a love of learning in students, and to help teachers inspire their students to achieve their full potential. We hope you enjoy using our platform and look forward to helping you on your learning journey.
