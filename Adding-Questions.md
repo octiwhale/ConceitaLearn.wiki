@@ -17,6 +17,8 @@ To create a multiple choice question, use the following format:
 
 In this example, the question is named "Question 1" and the type is set as "multichoice." The "correct" key is an array containing the correct answer, and the "incorrect" key is an array containing incorrect answer choices. You can add as many incorrect answer choices as needed.
 
+> Multiple-choice questions require at least one correct option but do not require any incorrect options, simply leave the incorrect array empty!
+
 Here's an example of a multiple choice question:
 
 ```json
